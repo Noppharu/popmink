@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pop MINK</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbar (มือถืออยู่ขวาบน) -->
+  <nav class="navbar">
+    <div class="nav-stats">
+      <div>Speed <b id="speed">0</b>/s</div>
+      <div>Best <b id="best">0</b>/s</div>
+      <div>Combo <b id="combo">0</b></div>
+    </div>
+  </nav>
+
+  <!-- Stage -->
+  <main class="stage">
+    <!-- BIG POP COUNTER -->
+    <div id="big-counter">0</div>
+
+    <!-- Cat -->
+    <img
+      id="cat"
+      src="assets/mink1.png"
+      draggable="false"
+      alt="Pop Cat"
+    />
+  </main>
+
+  <!-- Pop Button Zone -->
+  <div class="pop-zone">
+    <button class="pop-button" onclick="pop()">POP</button>
+  </div>
+
+  <!-- Time Attack Menu Button -->
+  <div class="time-attack-menu">
+    <button class="menu-btn" onclick="toggleTimeMenu()">⋮</button>
+  </div>
+
+  <!-- Time Attack Modal -->
+  <div id="timeModal" class="time-modal hidden">
+    <div class="modal-content">
+      <button class="close-btn" onclick="toggleTimeMenu()">✕</button>
+      <h2>Select Time</h2>
+      <div class="time-buttons">
+        <button onclick="startTimeAttack(10)">10s</button>
+        <button onclick="startTimeAttack(30)">30s</button>
+        <button onclick="startTimeAttack(60)">60s</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Countdown Display -->
+  <div id="countdownDisplay" class="countdown-display hidden">
+    <div id="countdownNumber">3</div>
+  </div>
+
+  <audio id="popSound" src="assets/pop.mp3" preload="auto"></audio>
+  <audio id="popSound" src="assets/pop.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
